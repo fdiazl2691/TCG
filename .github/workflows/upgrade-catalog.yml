@@ -1,0 +1,85 @@
+name: Upgrade collection dashboard
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: pokemon-pages
+  cancel-in-progress: false
+jobs:
+  upgrade:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Add expansion filters and valuation dashboard
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import re,json
+          p=Path('index.html')
+          s=p.read_text(encoding='utf-8')
+          m=re.search(r'const records\s*=\s*(\[.*?\]);',s,re.S)
+          if not m: raise RuntimeError('Inventory not found')
+          cards=json.loads(m[1])
+          if not cards or 'class="metrics"' not in s or 'id="lang"' not in s: raise RuntimeError('Unexpected catalogue structure')
+          block=r'''<!-- FER_DASHBOARD_V1 -->
+          <style>
+          #fer-dashboard{background:#12243a;border:1px solid #35516e;border-radius:16px;padding:16px;margin:6px 0 16px}#fer-dashboard h2{margin:0 0 7px;font-size:17px;color:#a9dfff}.fer-total{font-weight:800;font-size:clamp(28px,6vw,44px);color:#91e2c0;margin:6px 0}.fer-split{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:12px 0}.fer-split>div,#fer-visible{background:#0e1a2b;border:1px solid #294158;border-radius:12px;padding:12px}.fer-split strong,#fer-visible strong{display:block;font-size:clamp(18px,4vw,25px);margin:5px 0;color:#e4f5ff}.fer-track{height:9px;border-radius:8px;background:#2b3f55;overflow:hidden;margin:9px 0}.fer-track div{height:100%;background:#38a5db}.fer-help{font-size:12px;color:#a9bfd5;margin:6px 0}.fer-table{width:100%;border-collapse:collapse;font-size:13px}.fer-table th,.fer-table td{padding:9px 5px;text-align:right;border-bottom:1px solid #294158}.fer-table th:first-child,.fer-table td:first-child{text-align:left}.fer-set-link{color:#8bd8ff;background:none;border:0;padding:0;text-align:left;cursor:pointer;font:inherit}.fer-badge{display:inline-block;border:1px solid #35516e;color:#9bd9f6;padding:3px 7px;border-radius:6px;font-size:11px;margin:5px 0}.fer-controls{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.fer-controls label{margin:0}#fer-source,#fer-set{max-width:100%}@media(max-width:550px){#fer-dashboard{padding:12px}.fer-split>div{padding:9px}.fer-table{font-size:12px}}
+          </style>
+          <script>
+          (()=>{
+            const money=v=>v===null?'N/D':new Intl.NumberFormat('es-CL',{style:'currency',currency:'USD',minimumFractionDigits:2,maximumFractionDigits:2}).format(v).replace('US$','US$ ');
+            const valid=v=>typeof v==='number'&&Number.isFinite(v)&&v>0;
+            const map=new Map(records.map(r=>[r.id,r]));
+            const setOf=r=>r.set||'Por confirmar';
+            const allSets=[...new Set(records.map(setOf))].sort((a,b)=>a==='Por confirmar'?1:b==='Por confirmar'?-1:a.localeCompare(b));
+            const display=s=>s==='151'?'Scarlet & Violet 151':s;
+            const d=document.createElement('div');d.id='fer-dashboard';
+            d.innerHTML=`<h2>Total Market Value</h2><div class="fer-total" id="fer-global">N/D</div><small id="fer-global-count"></small><div class="fer-split"><div><small>My Collection</small><strong id="fer-personal">N/D</strong><small id="fer-personal-count"></small></div><div><small>Lapras Collection</small><strong id="fer-lapras">N/D</strong><small id="fer-lapras-count"></small></div></div><div class="fer-track"><div id="fer-progress"></div></div><p class="fer-help" id="fer-coverage"></p><div class="fer-controls"><label for="fer-source">Metodo de valorizacion</label><select id="fer-source"><option value="priority">TCGplayer prioritario</option><option value="tcg">Solo TCGplayer</option><option value="cm">Solo Cardmarket</option><option value="pc">Solo PriceCharting</option><option value="average">Promedio disponible</option><option value="median">Mediana disponible</option></select></div><p class="fer-help">USD. Sin estimaciones anteriores. N/D no se suma; si falta una fuente, la prioridad usa Cardmarket y luego PriceCharting. Referencias de distintas fechas y condiciones.</p><div id="fer-visible"><small>Valorizacion de la seleccion actual</small><strong id="fer-visible-value">N/D</strong><small id="fer-visible-count"></small></div><details><summary>Desglose por expansion / coleccion TCG</summary><p class="fer-help">Pulsa una expansion para filtrar las cartas. El desglose respeta el grupo, idioma y busqueda actuales.</p><table class="fer-table"><thead><tr><th>Expansion</th><th>Cartas</th><th>Con precio</th><th>USD</th></tr></thead><tbody id="fer-set-rows"></tbody></table></details>`;
+            document.querySelector('.metrics').replaceWith(d);
+            const source=document.getElementById('fer-source');
+            const picker=document.createElement('select');picker.id='fer-set';picker.setAttribute('aria-label','Expansion TCG');picker.add(new Option('Todas las expansiones',''));allSets.forEach(s=>picker.add(new Option(display(s),s)));document.querySelector('.filters').append(picker);
+            const cards=[...document.querySelectorAll('article[data-id]')];
+            cards.forEach(el=>{const r=map.get(el.dataset.id);if(!r)return;el.dataset.expansion=setOf(r);const tag=document.createElement('span');tag.className='fer-badge';tag.textContent=display(setOf(r));el.querySelector('.info h3')?.after(tag)});
+            function price(r){const vs=[r.tcg,r.cm,r.pc].filter(valid);const mode=source.value;if(mode==='priority')return vs[0]??null;if(mode==='average')return vs.length?vs.reduce((a,b)=>a+b,0)/vs.length:null;if(mode==='median'){vs.sort((a,b)=>a-b);const i=Math.floor(vs.length/2);return !vs.length?null:vs.length%2?vs[i]:(vs[i-1]+vs[i])/2;}return valid(r[mode])?r[mode]:null;}
+            function stats(rs){let n=0,v=0;rs.forEach(r=>{const p=price(r);if(p!==null){n++;v+=p}});return {n,total:rs.length,v:n?v:null};}
+            function show(prefix,rs){const t=stats(rs);document.getElementById('fer-'+prefix).textContent=money(t.v);document.getElementById('fer-'+prefix+'-count').textContent=t.total+' cartas | '+t.n+' con precio';return t;}
+            const previous=filter;
+            function update(){previous();const base=cards.filter(el=>!el.hidden&&!el.closest('section').hidden&&map.has(el.dataset.id));base.forEach(el=>{if(picker.value&&el.dataset.expansion!==picker.value)el.hidden=true});const shown=base.filter(el=>!el.hidden).map(el=>map.get(el.dataset.id));const t=show('global',records);show('personal',records.filter(r=>r.group==='Personal'));show('lapras',records.filter(r=>r.group==='Lapras'));document.getElementById('fer-progress').style.width=(t.total?100*t.n/t.total:0)+'%';document.getElementById('fer-coverage').textContent=(t.total-t.n)+' cartas pendientes | Cobertura '+(t.total?100*t.n/t.total:0).toFixed(1)+'%';const v=stats(shown);document.getElementById('fer-visible-value').textContent=money(v.v);document.getElementById('fer-visible-count').textContent=v.total+' cartas | '+v.n+' con precio';const by=new Map();base.forEach(el=>{const r=map.get(el.dataset.id);const k=setOf(r);if(!by.has(k))by.set(k,[]);by.get(k).push(r)});const body=document.getElementById('fer-set-rows');body.replaceChildren();[...by].map(([k,rs])=>({k,...stats(rs)})).sort((a,b)=>(b.v??-1)-(a.v??-1)||a.k.localeCompare(b.k)).forEach(x=>{const row=body.insertRow();const btn=document.createElement('button');btn.type='button';btn.className='fer-set-link';btn.textContent=display(x.k);btn.onclick=()=>{picker.value=x.k;update();picker.scrollIntoView({block:'center',behavior:'smooth'})};row.insertCell().append(btn);[x.total,x.n,money(x.v)].forEach(v=>row.insertCell().textContent=v)});}
+            filter=update;
+            ['q','lang','sort','coverage'].forEach(id=>{const el=document.getElementById(id);if(el){if(id==='q')el.oninput=update;else el.onchange=update;}});
+            picker.onchange=update;source.onchange=update;update();
+          })();
+          </script><!-- /FER_DASHBOARD_V1 -->'''
+          original=s
+          if '<!-- FER_DASHBOARD_V1 -->' in s:
+              s=re.sub(r'<!-- FER_DASHBOARD_V1 -->.*?<!-- /FER_DASHBOARD_V1 -->',lambda _:block,s,count=1,flags=re.S)
+          else:
+              if '</body>' not in s: raise RuntimeError('Missing body')
+              s=s.replace('</body>',block+'\n</body>',1)
+          assert json.loads(re.search(r'const records\s*=\s*(\[.*?\]);',s,re.S)[1])==cards
+          p.write_text(s,encoding='utf-8')
+          print(f'Dashboard installed; {len(cards)} inventory entries preserved.')
+          PY
+      - name: Save dashboard
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add index.html
+          if ! git diff --cached --quiet; then git commit -m 'Add expansion filters and valuation dashboard'; git push; fi
+      - uses: actions/configure-pages@v5
+      - name: Prepare site
+        run: |
+          mkdir -p _site
+          cp index.html _site/
+          if [ -f price-history.json ]; then cp price-history.json _site/; fi
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - uses: actions/deploy-pages@v4
+        id: deploy
