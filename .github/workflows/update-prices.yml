@@ -1,0 +1,116 @@
+name: Update Pokemon prices
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 21 * * *'
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: pokemon-pages
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Refresh market prices
+        run: |
+          python - <<'PY'
+          import json, re, time, pathlib, datetime, urllib.request, html, unicodedata
+          root = pathlib.Path('index.html')
+          source = root.read_text()
+          match = re.search(r'const records\s*=\s*(\[.*?\]);', source, re.S)
+          if not match: raise RuntimeError('Inventory not found')
+          cards = json.loads(match[1])
+          path = pathlib.Path('price-history.json')
+          history = json.loads(path.read_text()) if path.exists() else {}
+          def get(url):
+              time.sleep(.2)
+              req = urllib.request.Request(url, headers={'User-Agent':'FersPokemonCollection/1.0'})
+              with urllib.request.urlopen(req, timeout=35) as r: return r.read().decode()
+          def data(url):
+              d = json.loads(get(url))
+              if not d.get('success'): raise RuntimeError(url)
+              return d['results']
+          def norm(s):
+              return re.sub(r'[^a-z0-9]', '', unicodedata.normalize('NFKD',str(s)).lower())
+          def number(s):
+              s = norm(str(s).split('/')[0]).replace('svp','').replace('mep','')
+              return re.sub(r'^([a-z]*)0+(?=\d)',r'\1',s)
+          base='https://tcgcsv.com/tcgplayer/3/'
+          stamp=get('https://tcgcsv.com/last-updated.txt').strip()
+          groups=data(base+'groups')
+          aliases={'151':['151','Scarlet Violet 151'], 'Scarlet & Violet Promos':['SV Black Star Promos','Scarlet Violet Black Star Promos'], 'Sword & Shield Promos':['SWSH Black Star Promos'], 'Sun & Moon Promos':['SM Black Star Promos'], 'Wizards Black Star Promos':['WotC Promo','Wizards Black Star Promos'], 'Crown Zenith: Galarian Gallery':['Crown Zenith Galarian Gallery'], 'Celebrations: Classic Collection':['Celebrations Classic Collection']}
+          def group_id(card):
+              names={norm(x) for x in [card['set']]+aliases.get(card['set'],[])}
+              found=[g['groupId'] for g in groups if norm(g['name']) in names or norm(g['name'].split(': ',1)[-1]) in names]
+              return found[0] if len(set(found))==1 else None
+          cache={}; updated={}; failed=[]
+          # Never price unresolved special printings or non-English cards using the English feed.
+          skip={'P011','P042','P112','P113','L015','L022','L023','L024','L025','L010','L013','L039'}
+          for c in cards:
+              if c['lang']!='EN' or c['id'] in skip or c['set']=='Por confirmar': continue
+              if re.search(r'sello|stamped|metal|posible',c['name'],re.I): continue
+              gid=group_id(c)
+              if gid is None: continue
+              try:
+                  if gid not in cache: cache[gid]=(data(base+str(gid)+'/products'),data(base+str(gid)+'/prices'))
+                  products, prices=cache[gid]
+                  n=number(c['num'])
+                  candidates=[]
+                  for p in products:
+                      fields={x['name']:x['value'] for x in p.get('extendedData',[])}
+                      pn=norm(p['name']); cn=norm(c['name'])
+                      if number(fields.get('Number',''))==n and n and (pn.startswith(cn) or cn.startswith(pn)) and not re.search(r'stamped|staff|metal|jumbo|oversized|first edition|\(1st edition\)',p['name'],re.I): candidates.append(p)
+                  if len(candidates)!=1: continue
+                  p=candidates[0]
+                  rows=[x for x in prices if x['productId']==p['productId'] and isinstance(x.get('marketPrice'),(float,int)) and x['marketPrice']>0]
+                  variant=(c['variant']+' '+c['name']).lower()
+                  desired='Reverse Holofoil' if 'reverse' in variant else 'Holofoil' if 'holo' in variant else 'Normal' if 'normal' in variant else None
+                  if c['id']=='L014': desired='Unlimited Holofoil'
+                  if desired: rows=[x for x in rows if x['subTypeName'].lower()==desired.lower()]
+                  elif len(rows)!=1: continue
+                  if len(rows)!=1: continue
+                  row=rows[0]; value=round(row['marketPrice'],2)
+                  updated[c['id']]={'price':value,'source':'TCGplayer via TCGCSV','date':stamp,'productId':p['productId'],'printing':row['subTypeName']}
+                  c['tcg']=value
+                  h=history.setdefault(c['id'],[])
+                  if not h or h[-1]['date']!=stamp: h.append(updated[c['id']])
+              except Exception as e:
+                  failed.append(str(e)); print(c['id'],e)
+          if not updated: raise RuntimeError('No exact matches; previous catalogue preserved')
+          def render(m):
+              a=m[0]; cid=re.search(r'data-id="([^"]+)"',a)
+              if not cid or cid[1] not in updated: return a
+              v=updated[cid[1]]
+              a=re.sub(r'(<span>TCGplayer</span>\s*<b>).*?(</b>)',lambda x:x[1]+'$'+format(v['price'],'.2f')+x[2],a,count=1)
+              a=re.sub(r'<small class="auto-price">.*?</small>','',a)
+              a=a.replace('</div><small class="note">','</div><small class="auto-price">TCGCSV: '+html.escape(stamp)+' · '+html.escape(v['printing'])+'</small><small class="note">',1)
+              return a
+          source=re.sub(r'<article\b.*?</article>',render,source,flags=re.S)
+          source=re.sub(r'const records\s*=\s*\[.*?\];',lambda _: 'const records='+json.dumps(cards,ensure_ascii=False).replace('</','<\\/')+';',source,count=1,flags=re.S)
+          root.write_text(source)
+          path.write_text(json.dumps(history,ensure_ascii=False,indent=2))
+          print(f'{len(updated)} prices updated; {len(cards)-len(updated)} unchanged; {len(failed)} errors')
+          PY
+      - name: Save prices and history
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add index.html price-history.json
+          if ! git diff --cached --quiet; then git commit -m 'Update TCGplayer market prices'; git push; fi
+      - uses: actions/configure-pages@v5
+      - name: Prepare site
+        run: |
+          mkdir -p _site
+          cp index.html price-history.json _site/
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - uses: actions/deploy-pages@v4
+        id: deploy
