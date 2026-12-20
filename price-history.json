@@ -90,6 +90,13 @@
       "date": "2026-12-19T20:06:21+0000",
       "productId": 516997,
       "printing": "Holofoil"
+    },
+    {
+      "price": 55.11,
+      "source": "TCGplayer via TCGCSV",
+      "date": "2026-12-20T20:05:43+0000",
+      "productId": 516997,
+      "printing": "Holofoil"
     }
   ],
   "P002": [
@@ -181,6 +188,13 @@
       "price": 78.15,
       "source": "TCGplayer via TCGCSV",
       "date": "2026-12-19T20:06:21+0000",
+      "productId": 502549,
+      "printing": "Holofoil"
+    },
+    {
+      "price": 77.24,
+      "source": "TCGplayer via TCGCSV",
+      "date": "2026-12-20T20:05:43+0000",
       "productId": 502549,
       "printing": "Holofoil"
     }
@@ -276,6 +290,13 @@
       "date": "2026-12-19T20:06:21+0000",
       "productId": 517048,
       "printing": "Holofoil"
+    },
+    {
+      "price": 71.63,
+      "source": "TCGplayer via TCGCSV",
+      "date": "2026-12-20T20:05:43+0000",
+      "productId": 517048,
+      "printing": "Holofoil"
     }
   ],
   "P004": [
@@ -367,6 +388,13 @@
       "price": 37.96,
       "source": "TCGplayer via TCGCSV",
       "date": "2026-12-19T20:06:21+0000",
+      "productId": 516998,
+      "printing": "Holofoil"
+    },
+    {
+      "price": 38.64,
+      "source": "TCGplayer via TCGCSV",
+      "date": "2026-12-20T20:05:43+0000",
       "productId": 516998,
       "printing": "Holofoil"
     }
@@ -462,6 +490,13 @@
       "date": "2026-12-19T20:06:21+0000",
       "productId": 517038,
       "printing": "Holofoil"
+    },
+    {
+      "price": 46.99,
+      "source": "TCGplayer via TCGCSV",
+      "date": "2026-12-20T20:05:43+0000",
+      "productId": 517038,
+      "printing": "Holofoil"
     }
   ],
   "P006": [
@@ -553,6 +588,13 @@
       "price": 52.73,
       "source": "TCGplayer via TCGCSV",
       "date": "2026-12-19T20:06:21+0000",
+      "productId": 517018,
+      "printing": "Holofoil"
+    },
+    {
+      "price": 53.56,
+      "source": "TCGplayer via TCGCSV",
+      "date": "2026-12-20T20:05:43+0000",
       "productId": 517018,
       "printing": "Holofoil"
     }
@@ -648,6 +690,13 @@
       "date": "2026-12-19T20:06:21+0000",
       "productId": 517047,
       "printing": "Holofoil"
+    },
+    {
+      "price": 53.59,
+      "source": "TCGplayer via TCGCSV",
+      "date": "2026-12-20T20:05:43+0000",
+      "productId": 517047,
+      "printing": "Holofoil"
     }
   ],
   "P009": [
@@ -739,6 +788,13 @@
       "price": 83.4,
       "source": "TCGplayer via TCGCSV",
       "date": "2026-12-19T20:06:21+0000",
+      "productId": 502556,
+      "printing": "Holofoil"
+    },
+    {
+      "price": 83.6,
+      "source": "TCGplayer via TCGCSV",
+      "date": "2026-12-20T20:05:43+0000",
       "productId": 502556,
       "printing": "Holofoil"
     }
@@ -834,6 +890,13 @@
       "date": "2026-12-19T20:06:21+0000",
       "productId": 517027,
       "printing": "Holofoil"
+    },
+    {
+      "price": 33.47,
+      "source": "TCGplayer via TCGCSV",
+      "date": "2026-12-20T20:05:43+0000",
+      "productId": 517027,
+      "printing": "Holofoil"
     }
   ],
   "P012": [
@@ -925,6 +988,13 @@
       "price": 54.58,
       "source": "TCGplayer via TCGCSV",
       "date": "2026-12-19T20:06:21+0000",
+      "productId": 517035,
+      "printing": "Holofoil"
+    },
+    {
+      "price": 55.41,
+      "source": "TCGplayer via TCGCSV",
+      "date": "2026-12-20T20:05:43+0000",
       "productId": 517035,
       "printing": "Holofoil"
     }
@@ -1020,6 +1090,13 @@
       "date": "2026-12-19T20:06:21+0000",
       "productId": 517025,
       "printing": "Holofoil"
+    },
+    {
+      "price": 17.02,
+      "source": "TCGplayer via TCGCSV",
+      "date": "2026-12-20T20:05:43+0000",
+      "productId": 517025,
+      "printing": "Holofoil"
     }
   ],
   "P015": [
@@ -1111,6 +1188,13 @@
       "price": 5.65,
       "source": "TCGplayer via TCGCSV",
       "date": "2026-12-19T20:06:21+0000",
+      "productId": 517021,
+      "printing": "Holofoil"
+    },
+    {
+      "price": 5.89,
+      "source": "TCGplayer via TCGCSV",
+      "date": "2026-12-20T20:05:43+0000",
       "productId": 517021,
       "printing": "Holofoil"
     }
@@ -1206,6 +1290,13 @@
       "date": "2026-12-19T20:06:21+0000",
       "productId": 517017,
       "printing": "Holofoil"
+    },
+    {
+      "price": 30.61,
+      "source": "TCGplayer via TCGCSV",
+      "date": "2026-12-20T20:05:43+0000",
+      "productId": 517017,
+      "printing": "Holofoil"
     }
   ],
   "P017": [
@@ -1297,6 +1388,13 @@
       "price": 8.46,
       "source": "TCGplayer via TCGCSV",
       "date": "2026-12-19T20:06:21+0000",
+      "productId": 517013,
+      "printing": "Holofoil"
+    },
+    {
+      "price": 8.94,
+      "source": "TCGplayer via TCGCSV",
+      "date": "2026-12-20T20:05:43+0000",
       "productId": 517013,
       "printing": "Holofoil"
     }
@@ -1392,6 +1490,13 @@
       "date": "2026-12-19T20:06:21+0000",
       "productId": 478098,
       "printing": "Holofoil"
+    },
+    {
+      "price": 13.31,
+      "source": "TCGplayer via TCGCSV",
+      "date": "2026-12-20T20:05:43+0000",
+      "productId": 478098,
+      "printing": "Holofoil"
     }
   ],
   "P022": [
@@ -1483,6 +1588,13 @@
       "price": 2.03,
       "source": "TCGplayer via TCGCSV",
       "date": "2026-12-19T20:06:21+0000",
+      "productId": 451394,
+      "printing": "Holofoil"
+    },
+    {
+      "price": 2.13,
+      "source": "TCGplayer via TCGCSV",
+      "date": "2026-12-20T20:05:43+0000",
       "productId": 451394,
       "printing": "Holofoil"
     }
@@ -1578,6 +1690,13 @@
       "date": "2026-12-19T20:06:21+0000",
       "productId": 478093,
       "printing": "Holofoil"
+    },
+    {
+      "price": 6.47,
+      "source": "TCGplayer via TCGCSV",
+      "date": "2026-12-20T20:05:43+0000",
+      "productId": 478093,
+      "printing": "Holofoil"
     }
   ],
   "P028": [
@@ -1669,6 +1788,13 @@
       "price": 0.91,
       "source": "TCGplayer via TCGCSV",
       "date": "2026-12-19T20:06:21+0000",
+      "productId": 250293,
+      "printing": "Holofoil"
+    },
+    {
+      "price": 1.09,
+      "source": "TCGplayer via TCGCSV",
+      "date": "2026-12-20T20:05:43+0000",
       "productId": 250293,
       "printing": "Holofoil"
     }
@@ -1764,6 +1890,13 @@
       "date": "2026-12-19T20:06:21+0000",
       "productId": 567490,
       "printing": "Holofoil"
+    },
+    {
+      "price": 8.04,
+      "source": "TCGplayer via TCGCSV",
+      "date": "2026-12-20T20:05:43+0000",
+      "productId": 567490,
+      "printing": "Holofoil"
     }
   ],
   "P031": [
@@ -1855,6 +1988,13 @@
       "price": 10.04,
       "source": "TCGplayer via TCGCSV",
       "date": "2026-12-19T20:06:21+0000",
+      "productId": 542902,
+      "printing": "Holofoil"
+    },
+    {
+      "price": 10.02,
+      "source": "TCGplayer via TCGCSV",
+      "date": "2026-12-20T20:05:43+0000",
       "productId": 542902,
       "printing": "Holofoil"
     }
@@ -1950,6 +2090,13 @@
       "date": "2026-12-19T20:06:21+0000",
       "productId": 542902,
       "printing": "Holofoil"
+    },
+    {
+      "price": 10.02,
+      "source": "TCGplayer via TCGCSV",
+      "date": "2026-12-20T20:05:43+0000",
+      "productId": 542902,
+      "printing": "Holofoil"
     }
   ],
   "P034": [
@@ -2041,6 +2188,13 @@
       "price": 5.73,
       "source": "TCGplayer via TCGCSV",
       "date": "2026-12-19T20:06:21+0000",
+      "productId": 623595,
+      "printing": "Holofoil"
+    },
+    {
+      "price": 5.63,
+      "source": "TCGplayer via TCGCSV",
+      "date": "2026-12-20T20:05:43+0000",
       "productId": 623595,
       "printing": "Holofoil"
     }
@@ -2136,6 +2290,13 @@
       "date": "2026-12-19T20:06:21+0000",
       "productId": 567441,
       "printing": "Holofoil"
+    },
+    {
+      "price": 3.75,
+      "source": "TCGplayer via TCGCSV",
+      "date": "2026-12-20T20:05:43+0000",
+      "productId": 567441,
+      "printing": "Holofoil"
     }
   ],
   "P039": [
@@ -2227,6 +2388,13 @@
       "price": 38.54,
       "source": "TCGplayer via TCGCSV",
       "date": "2026-12-19T20:06:21+0000",
+      "productId": 542886,
+      "printing": "Holofoil"
+    },
+    {
+      "price": 38.81,
+      "source": "TCGplayer via TCGCSV",
+      "date": "2026-12-20T20:05:43+0000",
       "productId": 542886,
       "printing": "Holofoil"
     }
@@ -2322,6 +2490,13 @@
       "date": "2026-12-19T20:06:21+0000",
       "productId": 567474,
       "printing": "Holofoil"
+    },
+    {
+      "price": 18.13,
+      "source": "TCGplayer via TCGCSV",
+      "date": "2026-12-20T20:05:43+0000",
+      "productId": 567474,
+      "printing": "Holofoil"
     }
   ],
   "P044": [
@@ -2413,6 +2588,13 @@
       "price": 3.72,
       "source": "TCGplayer via TCGCSV",
       "date": "2026-12-19T20:06:21+0000",
+      "productId": 623597,
+      "printing": "Holofoil"
+    },
+    {
+      "price": 3.65,
+      "source": "TCGplayer via TCGCSV",
+      "date": "2026-12-20T20:05:43+0000",
       "productId": 623597,
       "printing": "Holofoil"
     }
@@ -2508,6 +2690,13 @@
       "date": "2026-12-19T20:06:21+0000",
       "productId": 250294,
       "printing": "Holofoil"
+    },
+    {
+      "price": 6.96,
+      "source": "TCGplayer via TCGCSV",
+      "date": "2026-12-20T20:05:43+0000",
+      "productId": 250294,
+      "printing": "Holofoil"
     }
   ],
   "P046": [
@@ -2599,6 +2788,13 @@
       "price": 1.89,
       "source": "TCGplayer via TCGCSV",
       "date": "2026-12-19T20:06:21+0000",
+      "productId": 250326,
+      "printing": "Holofoil"
+    },
+    {
+      "price": 2.06,
+      "source": "TCGplayer via TCGCSV",
+      "date": "2026-12-20T20:05:43+0000",
       "productId": 250326,
       "printing": "Holofoil"
     }
@@ -2694,6 +2890,13 @@
       "date": "2026-12-19T20:06:21+0000",
       "productId": 250335,
       "printing": "Holofoil"
+    },
+    {
+      "price": 4.35,
+      "source": "TCGplayer via TCGCSV",
+      "date": "2026-12-20T20:05:43+0000",
+      "productId": 250335,
+      "printing": "Holofoil"
     }
   ],
   "P048": [
@@ -2785,6 +2988,13 @@
       "price": 77.65,
       "source": "TCGplayer via TCGCSV",
       "date": "2026-12-19T20:06:21+0000",
+      "productId": 567418,
+      "printing": "Holofoil"
+    },
+    {
+      "price": 77.6,
+      "source": "TCGplayer via TCGCSV",
+      "date": "2026-12-20T20:05:43+0000",
       "productId": 567418,
       "printing": "Holofoil"
     }
@@ -2880,6 +3090,13 @@
       "date": "2026-12-19T20:06:21+0000",
       "productId": 589888,
       "printing": "Holofoil"
+    },
+    {
+      "price": 5.82,
+      "source": "TCGplayer via TCGCSV",
+      "date": "2026-12-20T20:05:43+0000",
+      "productId": 589888,
+      "printing": "Holofoil"
     }
   ],
   "P051": [
@@ -2971,6 +3188,13 @@
       "price": 10.04,
       "source": "TCGplayer via TCGCSV",
       "date": "2026-12-19T20:06:21+0000",
+      "productId": 567434,
+      "printing": "Holofoil"
+    },
+    {
+      "price": 9.83,
+      "source": "TCGplayer via TCGCSV",
+      "date": "2026-12-20T20:05:43+0000",
       "productId": 567434,
       "printing": "Holofoil"
     }
@@ -3066,6 +3290,13 @@
       "date": "2026-12-19T20:06:21+0000",
       "productId": 567427,
       "printing": "Holofoil"
+    },
+    {
+      "price": 7.42,
+      "source": "TCGplayer via TCGCSV",
+      "date": "2026-12-20T20:05:43+0000",
+      "productId": 567427,
+      "printing": "Holofoil"
     }
   ],
   "P054": [
@@ -3157,6 +3388,13 @@
       "price": 2.27,
       "source": "TCGplayer via TCGCSV",
       "date": "2026-12-19T20:06:21+0000",
+      "productId": 517041,
+      "printing": "Holofoil"
+    },
+    {
+      "price": 2.27,
+      "source": "TCGplayer via TCGCSV",
+      "date": "2026-12-20T20:05:43+0000",
       "productId": 517041,
       "printing": "Holofoil"
     }
@@ -3252,6 +3490,13 @@
       "date": "2026-12-19T20:06:21+0000",
       "productId": 517042,
       "printing": "Holofoil"
+    },
+    {
+      "price": 2.4,
+      "source": "TCGplayer via TCGCSV",
+      "date": "2026-12-20T20:05:43+0000",
+      "productId": 517042,
+      "printing": "Holofoil"
     }
   ],
   "P057": [
@@ -3343,6 +3588,13 @@
       "price": 11.88,
       "source": "TCGplayer via TCGCSV",
       "date": "2026-12-19T20:06:21+0000",
+      "productId": 517030,
+      "printing": "Holofoil"
+    },
+    {
+      "price": 12.01,
+      "source": "TCGplayer via TCGCSV",
+      "date": "2026-12-20T20:05:43+0000",
       "productId": 517030,
       "printing": "Holofoil"
     }
@@ -3438,6 +3690,13 @@
       "date": "2026-12-19T20:06:21+0000",
       "productId": 250303,
       "printing": "Holofoil"
+    },
+    {
+      "price": 4.69,
+      "source": "TCGplayer via TCGCSV",
+      "date": "2026-12-20T20:05:43+0000",
+      "productId": 250303,
+      "printing": "Holofoil"
     }
   ],
   "P066": [
@@ -3529,6 +3788,13 @@
       "price": 4.54,
       "source": "TCGplayer via TCGCSV",
       "date": "2026-12-19T20:06:21+0000",
+      "productId": 250303,
+      "printing": "Holofoil"
+    },
+    {
+      "price": 4.69,
+      "source": "TCGplayer via TCGCSV",
+      "date": "2026-12-20T20:05:43+0000",
       "productId": 250303,
       "printing": "Holofoil"
     }
@@ -3624,6 +3890,13 @@
       "date": "2026-12-19T20:06:21+0000",
       "productId": 250303,
       "printing": "Holofoil"
+    },
+    {
+      "price": 4.69,
+      "source": "TCGplayer via TCGCSV",
+      "date": "2026-12-20T20:05:43+0000",
+      "productId": 250303,
+      "printing": "Holofoil"
     }
   ],
   "P071": [
@@ -3715,6 +3988,13 @@
       "price": 40.54,
       "source": "TCGplayer via TCGCSV",
       "date": "2026-12-19T20:06:21+0000",
+      "productId": 284258,
+      "printing": "Holofoil"
+    },
+    {
+      "price": 40.17,
+      "source": "TCGplayer via TCGCSV",
+      "date": "2026-12-20T20:05:43+0000",
       "productId": 284258,
       "printing": "Holofoil"
     }
@@ -3810,6 +4090,13 @@
       "date": "2026-12-19T20:06:21+0000",
       "productId": 250305,
       "printing": "Holofoil"
+    },
+    {
+      "price": 5.27,
+      "source": "TCGplayer via TCGCSV",
+      "date": "2026-12-20T20:05:43+0000",
+      "productId": 250305,
+      "printing": "Holofoil"
     }
   ],
   "P080": [
@@ -3901,6 +4188,13 @@
       "price": 24.32,
       "source": "TCGplayer via TCGCSV",
       "date": "2026-12-19T20:06:21+0000",
+      "productId": 226594,
+      "printing": "Holofoil"
+    },
+    {
+      "price": 23.91,
+      "source": "TCGplayer via TCGCSV",
+      "date": "2026-12-20T20:05:43+0000",
       "productId": 226594,
       "printing": "Holofoil"
     }
@@ -3996,6 +4290,13 @@
       "date": "2026-12-19T20:06:21+0000",
       "productId": 232519,
       "printing": "Holofoil"
+    },
+    {
+      "price": 1.76,
+      "source": "TCGplayer via TCGCSV",
+      "date": "2026-12-20T20:05:43+0000",
+      "productId": 232519,
+      "printing": "Holofoil"
     }
   ],
   "P082": [
@@ -4087,6 +4388,13 @@
       "price": 2.39,
       "source": "TCGplayer via TCGCSV",
       "date": "2026-12-19T20:06:21+0000",
+      "productId": 232402,
+      "printing": "Holofoil"
+    },
+    {
+      "price": 2.39,
+      "source": "TCGplayer via TCGCSV",
+      "date": "2026-12-20T20:05:43+0000",
       "productId": 232402,
       "printing": "Holofoil"
     }
@@ -4182,6 +4490,13 @@
       "date": "2026-12-19T20:06:21+0000",
       "productId": 226554,
       "printing": "Holofoil"
+    },
+    {
+      "price": 4.64,
+      "source": "TCGplayer via TCGCSV",
+      "date": "2026-12-20T20:05:43+0000",
+      "productId": 226554,
+      "printing": "Holofoil"
     }
   ],
   "P084": [
@@ -4273,6 +4588,13 @@
       "price": 3.73,
       "source": "TCGplayer via TCGCSV",
       "date": "2026-12-19T20:06:21+0000",
+      "productId": 232414,
+      "printing": "Holofoil"
+    },
+    {
+      "price": 3.64,
+      "source": "TCGplayer via TCGCSV",
+      "date": "2026-12-20T20:05:43+0000",
       "productId": 232414,
       "printing": "Holofoil"
     }
@@ -4368,6 +4690,13 @@
       "date": "2026-12-19T20:06:21+0000",
       "productId": 662152,
       "printing": "Holofoil"
+    },
+    {
+      "price": 3.48,
+      "source": "TCGplayer via TCGCSV",
+      "date": "2026-12-20T20:05:43+0000",
+      "productId": 662152,
+      "printing": "Holofoil"
     }
   ],
   "P086": [
@@ -4459,6 +4788,13 @@
       "price": 9.46,
       "source": "TCGplayer via TCGCSV",
       "date": "2026-12-19T20:06:21+0000",
+      "productId": 676030,
+      "printing": "Holofoil"
+    },
+    {
+      "price": 9.57,
+      "source": "TCGplayer via TCGCSV",
+      "date": "2026-12-20T20:05:43+0000",
       "productId": 676030,
       "printing": "Holofoil"
     }
@@ -4554,6 +4890,13 @@
       "date": "2026-12-19T20:06:21+0000",
       "productId": 676080,
       "printing": "Holofoil"
+    },
+    {
+      "price": 3.44,
+      "source": "TCGplayer via TCGCSV",
+      "date": "2026-12-20T20:05:43+0000",
+      "productId": 676080,
+      "printing": "Holofoil"
     }
   ],
   "P088": [
@@ -4645,6 +4988,13 @@
       "price": 6.54,
       "source": "TCGplayer via TCGCSV",
       "date": "2026-12-19T20:06:21+0000",
+      "productId": 478023,
+      "printing": "Holofoil"
+    },
+    {
+      "price": 6.62,
+      "source": "TCGplayer via TCGCSV",
+      "date": "2026-12-20T20:05:43+0000",
       "productId": 478023,
       "printing": "Holofoil"
     }
@@ -4740,6 +5090,13 @@
       "date": "2026-12-19T20:06:21+0000",
       "productId": 475445,
       "printing": "Holofoil"
+    },
+    {
+      "price": 16.35,
+      "source": "TCGplayer via TCGCSV",
+      "date": "2026-12-20T20:05:43+0000",
+      "productId": 475445,
+      "printing": "Holofoil"
     }
   ],
   "P096": [
@@ -4831,6 +5188,13 @@
       "price": 29.2,
       "source": "TCGplayer via TCGCSV",
       "date": "2026-12-19T20:06:21+0000",
+      "productId": 523889,
+      "printing": "Holofoil"
+    },
+    {
+      "price": 29.42,
+      "source": "TCGplayer via TCGCSV",
+      "date": "2026-12-20T20:05:43+0000",
       "productId": 523889,
       "printing": "Holofoil"
     }
@@ -4926,6 +5290,13 @@
       "date": "2026-12-19T20:06:21+0000",
       "productId": 662195,
       "printing": "Holofoil"
+    },
+    {
+      "price": 11.75,
+      "source": "TCGplayer via TCGCSV",
+      "date": "2026-12-20T20:05:43+0000",
+      "productId": 662195,
+      "printing": "Holofoil"
     }
   ],
   "P098": [
@@ -5017,6 +5388,13 @@
       "price": 60.85,
       "source": "TCGplayer via TCGCSV",
       "date": "2026-12-19T20:06:21+0000",
+      "productId": 113687,
+      "printing": "Holofoil"
+    },
+    {
+      "price": 60.85,
+      "source": "TCGplayer via TCGCSV",
+      "date": "2026-12-20T20:05:43+0000",
       "productId": 113687,
       "printing": "Holofoil"
     }
@@ -5112,6 +5490,13 @@
       "date": "2026-12-19T20:06:21+0000",
       "productId": 623588,
       "printing": "Holofoil"
+    },
+    {
+      "price": 13.94,
+      "source": "TCGplayer via TCGCSV",
+      "date": "2026-12-20T20:05:43+0000",
+      "productId": 623588,
+      "printing": "Holofoil"
     }
   ],
   "P102": [
@@ -5203,6 +5588,13 @@
       "price": 3.7,
       "source": "TCGplayer via TCGCSV",
       "date": "2026-12-19T20:06:21+0000",
+      "productId": 478021,
+      "printing": "Holofoil"
+    },
+    {
+      "price": 3.62,
+      "source": "TCGplayer via TCGCSV",
+      "date": "2026-12-20T20:05:43+0000",
       "productId": 478021,
       "printing": "Holofoil"
     }
@@ -5298,6 +5690,13 @@
       "date": "2026-12-19T20:06:21+0000",
       "productId": 478066,
       "printing": "Holofoil"
+    },
+    {
+      "price": 27.32,
+      "source": "TCGplayer via TCGCSV",
+      "date": "2026-12-20T20:05:43+0000",
+      "productId": 478066,
+      "printing": "Holofoil"
     }
   ],
   "P106": [
@@ -5389,6 +5788,13 @@
       "price": 3.5,
       "source": "TCGplayer via TCGCSV",
       "date": "2026-12-19T20:06:21+0000",
+      "productId": 478041,
+      "printing": "Holofoil"
+    },
+    {
+      "price": 3.44,
+      "source": "TCGplayer via TCGCSV",
+      "date": "2026-12-20T20:05:43+0000",
       "productId": 478041,
       "printing": "Holofoil"
     }
@@ -5484,6 +5890,13 @@
       "date": "2026-12-19T20:06:21+0000",
       "productId": 478020,
       "printing": "Holofoil"
+    },
+    {
+      "price": 10.87,
+      "source": "TCGplayer via TCGCSV",
+      "date": "2026-12-20T20:05:43+0000",
+      "productId": 478020,
+      "printing": "Holofoil"
     }
   ],
   "P108": [
@@ -5575,6 +5988,13 @@
       "price": 17.3,
       "source": "TCGplayer via TCGCSV",
       "date": "2026-12-19T20:06:21+0000",
+      "productId": 478024,
+      "printing": "Holofoil"
+    },
+    {
+      "price": 17.29,
+      "source": "TCGplayer via TCGCSV",
+      "date": "2026-12-20T20:05:43+0000",
       "productId": 478024,
       "printing": "Holofoil"
     }
@@ -5670,6 +6090,13 @@
       "date": "2026-12-19T20:06:21+0000",
       "productId": 250309,
       "printing": "Holofoil"
+    },
+    {
+      "price": 3.38,
+      "source": "TCGplayer via TCGCSV",
+      "date": "2026-12-20T20:05:43+0000",
+      "productId": 250309,
+      "printing": "Holofoil"
     }
   ],
   "P111": [
@@ -5761,6 +6188,13 @@
       "price": 5.99,
       "source": "TCGplayer via TCGCSV",
       "date": "2026-12-19T20:06:21+0000",
+      "productId": 276960,
+      "printing": "Holofoil"
+    },
+    {
+      "price": 6.04,
+      "source": "TCGplayer via TCGCSV",
+      "date": "2026-12-20T20:05:43+0000",
       "productId": 276960,
       "printing": "Holofoil"
     }
@@ -5856,6 +6290,13 @@
       "date": "2026-12-19T20:06:21+0000",
       "productId": 253275,
       "printing": "Holofoil"
+    },
+    {
+      "price": 14.83,
+      "source": "TCGplayer via TCGCSV",
+      "date": "2026-12-20T20:05:43+0000",
+      "productId": 253275,
+      "printing": "Holofoil"
     }
   ],
   "P120": [
@@ -5947,6 +6388,13 @@
       "price": 13.65,
       "source": "TCGplayer via TCGCSV",
       "date": "2026-12-19T20:06:21+0000",
+      "productId": 250319,
+      "printing": "Holofoil"
+    },
+    {
+      "price": 13.84,
+      "source": "TCGplayer via TCGCSV",
+      "date": "2026-12-20T20:05:43+0000",
       "productId": 250319,
       "printing": "Holofoil"
     }
@@ -6042,6 +6490,13 @@
       "date": "2026-12-19T20:06:21+0000",
       "productId": 264210,
       "printing": "Holofoil"
+    },
+    {
+      "price": 20.7,
+      "source": "TCGplayer via TCGCSV",
+      "date": "2026-12-20T20:05:43+0000",
+      "productId": 264210,
+      "printing": "Holofoil"
     }
   ],
   "P122": [
@@ -6133,6 +6588,13 @@
       "price": 1.35,
       "source": "TCGplayer via TCGCSV",
       "date": "2026-12-19T20:06:21+0000",
+      "productId": 452020,
+      "printing": "Holofoil"
+    },
+    {
+      "price": 1.34,
+      "source": "TCGplayer via TCGCSV",
+      "date": "2026-12-20T20:05:43+0000",
       "productId": 452020,
       "printing": "Holofoil"
     }
@@ -6228,6 +6690,13 @@
       "date": "2026-12-19T20:06:21+0000",
       "productId": 264217,
       "printing": "Holofoil"
+    },
+    {
+      "price": 3.41,
+      "source": "TCGplayer via TCGCSV",
+      "date": "2026-12-20T20:05:43+0000",
+      "productId": 264217,
+      "printing": "Holofoil"
     }
   ],
   "P124": [
@@ -6319,6 +6788,13 @@
       "price": 24.84,
       "source": "TCGplayer via TCGCSV",
       "date": "2026-12-19T20:06:21+0000",
+      "productId": 264211,
+      "printing": "Holofoil"
+    },
+    {
+      "price": 24.8,
+      "source": "TCGplayer via TCGCSV",
+      "date": "2026-12-20T20:05:43+0000",
       "productId": 264211,
       "printing": "Holofoil"
     }
@@ -6414,6 +6890,13 @@
       "date": "2026-12-19T20:06:21+0000",
       "productId": 284270,
       "printing": "Holofoil"
+    },
+    {
+      "price": 28.57,
+      "source": "TCGplayer via TCGCSV",
+      "date": "2026-12-20T20:05:43+0000",
+      "productId": 284270,
+      "printing": "Holofoil"
     }
   ],
   "P126": [
@@ -6505,6 +6988,13 @@
       "price": 81.49,
       "source": "TCGplayer via TCGCSV",
       "date": "2026-12-19T20:06:21+0000",
+      "productId": 88429,
+      "printing": "Normal"
+    },
+    {
+      "price": 81.49,
+      "source": "TCGplayer via TCGCSV",
+      "date": "2026-12-20T20:05:43+0000",
       "productId": 88429,
       "printing": "Normal"
     }
@@ -6600,6 +7090,13 @@
       "date": "2026-12-19T20:06:21+0000",
       "productId": 684329,
       "printing": "Holofoil"
+    },
+    {
+      "price": 0.56,
+      "source": "TCGplayer via TCGCSV",
+      "date": "2026-12-20T20:05:43+0000",
+      "productId": 684329,
+      "printing": "Holofoil"
     }
   ],
   "L019": [
@@ -6691,6 +7188,13 @@
       "price": 4.09,
       "source": "TCGplayer via TCGCSV",
       "date": "2026-12-19T20:06:21+0000",
+      "productId": 232501,
+      "printing": "Holofoil"
+    },
+    {
+      "price": 4.11,
+      "source": "TCGplayer via TCGCSV",
+      "date": "2026-12-20T20:05:43+0000",
       "productId": 232501,
       "printing": "Holofoil"
     }
@@ -6786,6 +7290,13 @@
       "date": "2026-12-19T20:06:21+0000",
       "productId": 477049,
       "printing": "Holofoil"
+    },
+    {
+      "price": 20.31,
+      "source": "TCGplayer via TCGCSV",
+      "date": "2026-12-20T20:05:43+0000",
+      "productId": 477049,
+      "printing": "Holofoil"
     }
   ],
   "L036": [
@@ -6877,6 +7388,13 @@
       "price": 0.47,
       "source": "TCGplayer via TCGCSV",
       "date": "2026-12-19T20:06:21+0000",
+      "productId": 253185,
+      "printing": "Reverse Holofoil"
+    },
+    {
+      "price": 0.47,
+      "source": "TCGplayer via TCGCSV",
+      "date": "2026-12-20T20:05:43+0000",
       "productId": 253185,
       "printing": "Reverse Holofoil"
     }
@@ -6972,6 +7490,13 @@
       "date": "2026-12-19T20:06:21+0000",
       "productId": 534158,
       "printing": "Normal"
+    },
+    {
+      "price": 0.13,
+      "source": "TCGplayer via TCGCSV",
+      "date": "2026-12-20T20:05:43+0000",
+      "productId": 534158,
+      "printing": "Normal"
     }
   ],
   "L042": [
@@ -7063,6 +7588,13 @@
       "price": 0.32,
       "source": "TCGplayer via TCGCSV",
       "date": "2026-12-19T20:06:21+0000",
+      "productId": 509761,
+      "printing": "Reverse Holofoil"
+    },
+    {
+      "price": 0.33,
+      "source": "TCGplayer via TCGCSV",
+      "date": "2026-12-20T20:05:43+0000",
       "productId": 509761,
       "printing": "Reverse Holofoil"
     }
@@ -7158,6 +7690,13 @@
       "date": "2026-12-19T20:06:21+0000",
       "productId": 263730,
       "printing": "Reverse Holofoil"
+    },
+    {
+      "price": 0.37,
+      "source": "TCGplayer via TCGCSV",
+      "date": "2026-12-20T20:05:43+0000",
+      "productId": 263730,
+      "printing": "Reverse Holofoil"
     }
   ],
   "L045": [
@@ -7249,6 +7788,13 @@
       "price": 0.32,
       "source": "TCGplayer via TCGCSV",
       "date": "2026-12-19T20:06:21+0000",
+      "productId": 567257,
+      "printing": "Reverse Holofoil"
+    },
+    {
+      "price": 0.32,
+      "source": "TCGplayer via TCGCSV",
+      "date": "2026-12-20T20:05:43+0000",
       "productId": 567257,
       "printing": "Reverse Holofoil"
     }
@@ -7344,6 +7890,13 @@
       "date": "2026-12-19T20:06:21+0000",
       "productId": 567257,
       "printing": "Reverse Holofoil"
+    },
+    {
+      "price": 0.32,
+      "source": "TCGplayer via TCGCSV",
+      "date": "2026-12-20T20:05:43+0000",
+      "productId": 567257,
+      "printing": "Reverse Holofoil"
     }
   ],
   "L047": [
@@ -7435,6 +7988,13 @@
       "price": 0.22,
       "source": "TCGplayer via TCGCSV",
       "date": "2026-12-19T20:06:21+0000",
+      "productId": 567257,
+      "printing": "Normal"
+    },
+    {
+      "price": 0.21,
+      "source": "TCGplayer via TCGCSV",
+      "date": "2026-12-20T20:05:43+0000",
       "productId": 567257,
       "printing": "Normal"
     }
@@ -7530,6 +8090,13 @@
       "date": "2026-12-19T20:06:21+0000",
       "productId": 567257,
       "printing": "Normal"
+    },
+    {
+      "price": 0.21,
+      "source": "TCGplayer via TCGCSV",
+      "date": "2026-12-20T20:05:43+0000",
+      "productId": 567257,
+      "printing": "Normal"
     }
   ],
   "L049": [
@@ -7621,6 +8188,13 @@
       "price": 0.29,
       "source": "TCGplayer via TCGCSV",
       "date": "2026-12-19T20:06:21+0000",
+      "productId": 276957,
+      "printing": "Holofoil"
+    },
+    {
+      "price": 0.28,
+      "source": "TCGplayer via TCGCSV",
+      "date": "2026-12-20T20:05:43+0000",
       "productId": 276957,
       "printing": "Holofoil"
     }
